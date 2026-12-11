@@ -7,7 +7,7 @@
       "name": "힐링타운",
       "description": "느긋하게 자라는 마인크래프트 RPG 서버",
       "icon": "https://m-min-o.github.io/healingtown-files/server-icon.png",
-      "version": "1.0.15",
+      "version": "1.0.16",
       "address": "min346.kro.kr:25565",
       "minecraftVersion": "1.21.4",
       "javaOptions": {
@@ -188,20 +188,6 @@
             "size": 163711,
             "MD5": "59c8ae912459442c192ff5537bf17f7a",
             "url": "https://m-min-o.github.io/healingtown-files/mods/caramelChat-mc1.21.1-fabric-1.2.2.jar"
-          },
-          "required": {
-            "value": false,
-            "def": true
-          }
-        },
-        {
-          "id": "kr.healingtown.mods:chat_heads:0.15.1",
-          "name": "Chat Heads",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 83375,
-            "MD5": "394bdcf4352659c4d3f6374629d7c525",
-            "url": "https://m-min-o.github.io/healingtown-files/mods/chat_heads-0.15.1-fabric-1.21.4.jar"
           },
           "required": {
             "value": false,
