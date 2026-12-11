@@ -7,7 +7,7 @@
       "name": "힐링타운",
       "description": "느긋하게 자라는 마인크래프트 RPG 서버",
       "icon": "https://m-min-o.github.io/healingtown-files/server-icon.png",
-      "version": "1.0.16",
+      "version": "1.0.17",
       "address": "min346.kro.kr:25565",
       "minecraftVersion": "1.21.4",
       "javaOptions": {
@@ -150,20 +150,6 @@
             "size": 38604,
             "MD5": "dd53bc3827ef2843dbf96ea00019e991",
             "url": "https://m-min-o.github.io/healingtown-files/mods/required/healingtown-chat-1.0.7.jar"
-          }
-        },
-        {
-          "id": "kr.healingtown.mods:skinlayers3d:1.11.1",
-          "name": "3d-Skin-Layers",
-          "type": "FabricMod",
-          "artifact": {
-            "size": 1965539,
-            "MD5": "2011c4c2805434bec125d404f4c2fb59",
-            "url": "https://m-min-o.github.io/healingtown-files/mods/skinlayers3d-fabric-1.11.1-mc1.21.4.jar"
-          },
-          "required": {
-            "value": false,
-            "def": true
           }
         },
         {
